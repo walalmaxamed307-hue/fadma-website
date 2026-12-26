@@ -1,0 +1,11 @@
+/* One consistent navbar surface across blog and article pages. */
+header{background:#fff!important;border-bottom:1px solid #e4e8f1!important;box-shadow:0 5px 20px rgba(24,34,59,.07)!important;backdrop-filter:none!important}
+header>.card,header .card:first-child,header .nav-container{background:transparent!important;border:0!important;box-shadow:none!important;backdrop-filter:none!important}
+header nav,header .navbar,header .nav-wrapper,header .nav-inner,header .nav-content{background:transparent!important;box-shadow:none!important}
+header a,header nav a{color:#18223b!important}
+header a:hover,header nav a:hover{color:#5b46e5!important}
+/* Remove legacy dark/brown navigation layers from individual article templates. */
+.navbar,.site-header,.main-header,.nav-container{background:#fff!important;color:#18223b!important;border-color:#e4e8f1!important}
+.navbar::before,.site-header::before,.main-header::before,.nav-container::before{background:transparent!important}
+.navbar a,.site-header a,.main-header a,.nav-container a{color:#18223b!important}
+@media(max-width:768px){header{box-shadow:0 3px 14px rgba(24,34,59,.07)!important}}
